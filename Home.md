@@ -1,4 +1,4 @@
-Welcome to the European Flu Forecasting Hub wiki!
+Welcome to the European Covid-19 Forecasting Hub wiki!
 
 For forecast visualisations and reports, go to the [Hub Website](https://respicast.ecdc.europa.eu/).
 
