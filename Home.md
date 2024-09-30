@@ -11,7 +11,7 @@ This is an adapted version of materials provided by the [US COVID-19 Forecast Hu
 
 ### Wiki Contents
 
-* [How to Join the EU Flu Forecasting Hub](How-to-join)
+* [How to Join the EU Covid19 Forecasting Hub](How-to-join)
 * [Preparing to Submit](Preparing-to-submit)
   * [Metadata](Metadata)
 * Forecasting
