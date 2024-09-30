@@ -22,7 +22,7 @@ The CSV file must be contain only the following columns (in any order). No addit
 | [`location`](#location) | string | An **ISO-2** or **ISO 3166-2:GB** country code |
 | [`output_type`](#output_type) | string | One of **"quantile"** or **"median"** |
 | [`output_type_id`](#output_type_id) | string | When `output_type = "quantile"`, one of the 23 accepted quantiles. When `output_type = "median"` shall be an empty string|
-| [`value`](#value) | decimal | The **forecasted incidence**, a non-negative number of new COVID19 cases in the target week and output type specified|
+| [`value`](#value) | decimal | The forecasted non-negative number of new COVID19 hospital admissions in the target week and output type specified|
 
 ### Notes on each variable
 #### origin_date
@@ -83,9 +83,9 @@ Values in this column should be non-negative decimal value.
 The following shows a few lines from an example CSV file complying with the required format:
 
     origin_date,target,target_end_date,horizon,location,output_type,output_type_id,value
-    2023-12-05,Hospitalisations,2023-12-03,1,IT,quantile,0.975,0.973104
-    2023-12-05,Hospitalisations,2023-12-10,2,IT,quantile,0.975,0.982182
-    2023-12-05,Hospitalisations,2023-12-17,3,IT,quantile,0.975,0.99
-    2023-12-05,Hospitalisations,2023-12-24,4,IT,quantile,0.975,1.084212
-    2023-12-05,Hospitalisations,2023-12-03,1,IT,quantile,0.250,0.5046
-    2023-12-05,Hospitalisations,2023-12-03,1,IT,median,,0.701233
+    2023-12-05,hospital_admissions,2023-12-03,1,IT,quantile,0.975,6255
+    2023-12-05,hospital_admissions,2023-12-10,2,IT,quantile,0.975,9356
+    2023-12-05,hospital_admissions,2023-12-17,3,IT,quantile,0.975,12022
+    2023-12-05,hospital_admissions,2023-12-24,4,IT,quantile,0.975,15097
+    2023-12-05,hospital_admissions,2023-12-03,1,IT,quantile,0.250,18324
+    2023-12-05,hospital_admissions,2023-12-03,1,IT,median,,23866
