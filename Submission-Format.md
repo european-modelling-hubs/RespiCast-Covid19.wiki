@@ -7,7 +7,7 @@ Each forecast file within the subdirectory should have the following name format
 
 `YYYY-MM-DD-team-model.csv`
 
-The date `YYYY-MM-DD` is the origin date of the forecast (i.e., last day of submission window). The `team` and `model` in this file name must match the name of the `model-output` directory this file is in (and correspond to the `team_abbr` and `model_abbr` parameters in the metadata file).
+The date `YYYY-MM-DD` is the origin date of the forecast (i.e., last day of submission window). The `<team>` and `<model>` in this file name must match the name of the `model-output` directory this file is in (and correspond to the `team_abbr` and `model_abbr` parameters in the metadata file).
 
 ## File format
 ### Required variables
@@ -16,13 +16,13 @@ The CSV file must be contain only the following columns (in any order). No addit
 | column | column type | description |
 | -------- | -------- | ------- |
 | [`origin_date`](#origin_date) | date | Date as **YYYY-MM-DD**, last day of submission window (Wednesday)|
-| [`target`](#target) | string | Fixed value: **"Hospitalisations"**|
+| [`target`](#target) | string | Fixed value: **"hospital_admissions"**|
 | [`target_end_date`](#target_date) | date | Date in format **YYYY-MM-DD**: the last day of the target week (Sunday)|
 | [`horizon`](#target_horizon) | integer | Week ahead from -1 to 4, i.e. target week of the forecast, starting from the week corresponding to the last ERVISS data update|
 | [`location`](#location) | string | An **ISO-2** or **ISO 3166-2:GB** country code |
 | [`output_type`](#output_type) | string | One of **"quantile"** or **"median"** |
 | [`output_type_id`](#output_type_id) | string | When `output_type = "quantile"`, one of the 23 accepted quantiles. When `output_type = "median"` shall be an empty string|
-| [`value`](#value) | decimal | The **forecasted incidence**, a non-negative number of new ILI cases per $100,000$ in the target week and output type specified|
+| [`value`](#value) | decimal | The **forecasted incidence**, a non-negative number of new COVID19 cases in the target week and output type specified|
 
 ### Notes on each variable
 #### origin_date
@@ -30,19 +30,19 @@ This should correspond with the date in the filename: see [above](#File-name). T
 **Note**: A file with `origin_date` and `target_end_date` for each submission round is provided [here](https://github.com/european-modelling-hubs/covid19ForecastHub/blob/main/supporting-files/forecasting_weeks.csv)
 
 #### target
-Values in the `target` column must be a character (string) equal to **"Hospitalisations"**
+Values in the `target` column must be a character (string) equal to **"hospital_admissions"**
 
 #### target\_end\_date
 Values in the `target_end_date` column must be a date in the format `YYYY-MM-DD`.
 
-This is the date for the forecast `target` and will be the Sunday at the end of the week time period. We provide a [template CSV](https://github.com/european-modelling-hubs/covid19ForecastHub/blob/main/supporting-files/isoweeks_2023-2024.csv) to convert between an ISO week and its end date.
+This is the date for the forecast `target` and will be the Sunday at the end of the week time period. We provide a [template CSV](https://github.com/european-modelling-hubs/covid19ForecastHub/blob/main/supporting-files/isoweeks_2024-2025.csv) to convert between an ISO week and its end date.
 
 **Note**: A file with `origin_date` and `target_end_date` for each submission round is provided [here](https://github.com/european-modelling-hubs/covid19ForecastHub/blob/main/supporting-files/forecasting_weeks.csv)
 
 #### horizon
 Values in the `horizon` column must be an integer indicating the week ahead to which the forecast is referred. The horizon is computed with respect to the week of the last data update. Consult the `forecasting_weeks` file for a correlation between the origin_date and the dates to which the horizons are related. Beginning from forecasting round 11 of the 2023-2024 season, we've introduced the inclusion of horizons 0 and -1. These horizons are also calculated in relation to the week of the last available ground truth target data point. 
 
-We use the [ISO week format](https://en.wikipedia.org/wiki/ISO_week_date). Each week starts on Monday and ends on Sunday. For more details check the [template file](https://github.com/european-modelling-hubs/covid19ForecastHub/blob/main/supporting-files/isoweeks_2023-2024.csv) for CSV files converting between dates and ISO weeks.
+We use the [ISO week format](https://en.wikipedia.org/wiki/ISO_week_date). Each week starts on Monday and ends on Sunday. For more details check the [template file](https://github.com/european-modelling-hubs/covid19ForecastHub/blob/main/supporting-files/isoweeks_2024-2025.csv) for CSV files converting between dates and ISO weeks.
 
 #### location
 Values in the `location` column must be one of the [ISO 3166-1 alpha-2](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2) (ISO-2) geocodes for EU countries or an [ISO 3166-2:GB](https://en.wikipedia.org/wiki/ISO_3166-2:GB) extended geocode for UK countries. We provide a [geocode file](https://github.com/european-modelling-hubs/covid19ForecastHub/blob/main/supporting-files/locations_iso2_codes.csv) to convert between country names and ISO-2 codes or, if using R, you can use the [countrycode package](https://cran.r-project.org/web/packages/countrycode/index.html).
