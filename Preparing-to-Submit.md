@@ -14,28 +14,28 @@ Broadly, the steps to submit are:
 
 2. Create a [metadata file](Metadata), including information about the team and methods. The metadata file should be placed in the folder `model-metadata` and named:
 
-    **`team-model.yml`**
+    **`<team>-<model>.yml`**
 
     Where:
     
-    * `team` is the team name (corresponding to the field `team_abbr` of the metadata file, see below) 
-    * `model` is the name of your model (corresponding to the field `model_abbr` of the metadata file, see below) 
+    * `<team>` is the team name (corresponding to the field `team_abbr` of the metadata file, see below) 
+    * `<model>` is the name of your model (corresponding to the field `model_abbr` of the metadata file, see below) 
 	
-    Both `team` and `model` must be less than 15 characters and can include only uppercase or lowercase letters, digits, the `_` and the `+` sign.
+    Both `<team>` and `<model>` must be less than 15 characters and can include only uppercase or lowercase letters, digits, the `_` and the `+` sign.
 
 
 3. Create a new sub-directory for your team. Each team stores their forecasts in a separate folder within the `model-output` folder of this repository.
 	Before submitting your first forecast, please create and name your own folder in the format:
     
-    **`team-model`**
+    **`<team>-<model>`**
     
 	Where:
     
-	* `team` is the team name (corresponding to the field `team_abbr` of the metadata file, see below) 
-	* `model` is the name of your model (corresponding to the field `model_abbr` of the metadata file, see below) 
+	* `<team>` is the team name (corresponding to the field `team_abbr` of the metadata file, see below) 
+	* `<model>` is the name of your model (corresponding to the field `model_abbr` of the metadata file, see below) 
 	
-    Both `team` and `model` must be less than 15 characters and can include only uppercase or lowercase letters, digits, the `_` and the `+` sign. 
-    If submitting multiple models, please create a `team-model` folder for each one.
+    Both `<team>` and `<model>` must be less than 15 characters and can include only uppercase or lowercase letters, digits, the `_` and the `+` sign. 
+    If submitting multiple models, please create a `<team>-<model>` folder for each one.
 
 
 4. Submit metadata and/or forecasts by [creating a pull request](https://guides.github.com/activities/forking/#making-a-pull-request)
@@ -47,6 +47,3 @@ The steps above are explained in more detail in the following pages, providing i
 * [submitting via the command line](Submitting-using-GitHub-Command-Line)
 
 If you are new to GitHub and pull request, here are some helpful beginner [guides to Github](https://makeapullrequest.com/).
-
-## Video Tutorial
-[![IMAGE ALT TEXT HERE](https://github.com/european-modelling-hubs/hub-tools/blob/main/submission_tutorial_img.png)](https://www.youtube.com/watch?v=Gpyc2fr9PYw)
