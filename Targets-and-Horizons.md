@@ -4,7 +4,7 @@ Please take care when submitting the forecasts to be clear which country and hor
 
 ## Targets
 We are currently focused on the forecast target of:
-* **Weekly ILI incidence**
+* **Weekly Hospitalisations**
 
 We only use **incident** forecasts: the count of new ILI cases per $100,000$ per week.
 
