@@ -15,4 +15,4 @@
 * Submitting
   * [Submitting using GitHub Website](Submitting-using-GitHub-Website)
   * [Submitting using GitHub Command Line](Submitting-using-GitHub-Command-Line)
-* [Frequently Asked Questions](https://github.com/european-modelling-hubs/covid19ForecastHub/wiki/Frequently-Asked-Questions)
+* [Frequently Asked Questions](https://github.com/european-modelling-hubs/RespiCast-Covid19/wiki/Frequently-Asked-Questions)

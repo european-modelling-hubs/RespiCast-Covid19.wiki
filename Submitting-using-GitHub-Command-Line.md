@@ -8,19 +8,19 @@ New forecast data has to be submitted using pull requests from a forked version 
 
 	To do so you need first to create a *Personal access token* (info [here](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)) with at least the _repo_, _workflow_ and _admin:org_ scopes enabled.
 
-3. [Fork and clone](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) the `covid19ForecastHub` repository using the  GitHub cli:
+3. [Fork and clone](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) the `RespiCast-Covid19` repository using the  GitHub cli:
 	
-	*gh repo fork european-modelling-hubs/covid19ForecastHub --clone=true*
+	*gh repo fork european-modelling-hubs/RespiCast-Covid19 --clone=true*
  
-4. Set default repository to use when querying the GitHub API for local clone to `covid19ForecastHub` using:  
+4. Set default repository to use when querying the GitHub API for local clone to `RespiCast-Covid19` using:  
 
-	*gh repo set-default european-modelling-hubs/covid19ForecastHub*
+	*gh repo set-default european-modelling-hubs/RespiCast-Covid19*
 
 5. Be sure your local fork is up to date with the original repo, syncing it:
 	
 	*git checkout main*
 
-	*gh repo sync <your_github_handle>/covid19ForecastHub -b main*
+	*gh repo sync <your_github_handle>/RespiCast-Covid19 -b main*
 	
 	*git pull*
 
@@ -42,7 +42,7 @@ New forecast data has to be submitted using pull requests from a forked version 
 	
 	*git commit -m "Commit comment"*
 
-10. Submit a [pull request](https://help.github.com/en/enterprise/2.16/user/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to the main branch of the [covid19ForecastHub](https://github.com/european-modelling-hubs/covid19ForecastHub) repository. Please use your team name, model name and submission date as the *title* of the pull request.
+10. Submit a [pull request](https://help.github.com/en/enterprise/2.16/user/github/collaborating-with-issues-and-pull-requests/creating-a-pull-request-from-a-fork) to the main branch of the [RespiCast-Covid19](https://github.com/european-modelling-hubs/RespiCast-Covid19) repository. Please use your team name, model name and submission date as the *title* of the pull request.
 
 	*gh pr create*
 
