@@ -1,6 +1,6 @@
 The ground truth data for forecasting targets can be found in the folder [`target-data`](https://github.com/european-modelling-hubs/RespiCast-Covid19/tree/main/target-data). To access the latest data file, use this [link](https://github.com/european-modelling-hubs/RespiCast-Covid19/blob/main/target-data/ERVISS/latest-hospital_admissions.csv) for ERVISS data and this [link](https://github.com/european-modelling-hubs/RespiCast-Covid19/blob/main/target-data/FluID/latest-hospital_admissions.csv) for FluID data. Alternatively, historical data files are stored in the `snapshots` folders and are named `YYYY-MM-DD-hospital_admissions.csv`, with `YYYY-MM-DD` representing the date of the last data update (which occurs every Friday). It's important to note that the `latest file` not only includes new data points but also the entire available history.
 
-Each ground truth CSV file contains the following columns:
+Each ground truth CSV file contains the following columns: 
 
 | column | column type | description |
 | -------- | -------- | ------- |
