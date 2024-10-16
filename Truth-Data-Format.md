@@ -12,10 +12,11 @@ Each ground truth CSV file contains the following columns:
 
 Below are illustrative rows as examples:
 
-    location,truth_date,year_week,value
-    AT,2023-11-26,2023-W47,2778.61155182025
-    AT,2023-11-19,2023-W46,2184.92925304376
-    AT,2023-11-12,2023-W45,2248.43487555352
+    target,location,truth_date,yearweek,value
+    hospital admissions,AT,2023-06-18,2023-W24,1
+    hospital admissions,AT,2023-06-11,2023-W23,2
+    hospital admissions,AT,2023-06-04,2023-W22,4
+    hospital admissions,AT,2023-05-28,2023-W21,3
 
 From the first row, for instance, we can read that in Austria (AT), during week $47$ of the year $2023$, ending on Sunday, November 26, 2023, the reported COVID19 hospital admissions were approximately $2778$.
 
