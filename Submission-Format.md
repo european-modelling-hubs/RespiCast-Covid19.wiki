@@ -16,7 +16,7 @@ The CSV file must be contain only the following columns (in any order). No addit
 | column | column type | description |
 | -------- | -------- | ------- |
 | [`origin_date`](#origin_date) | date | Date as **YYYY-MM-DD**, last day of submission window (Wednesday)|
-| [`target`](#target) | string | Fixed value: **"hospital_admissions"**|
+| [`target`](#target) | string | Fixed value: **"hospital admissions"**|
 | [`target_end_date`](#target_date) | date | Date in format **YYYY-MM-DD**: the last day of the target week (Sunday)|
 | [`horizon`](#target_horizon) | integer | Week ahead from -1 to 4, i.e. target week of the forecast, starting from the week corresponding to the last ERVISS data update|
 | [`location`](#location) | string | An **ISO-2** or **ISO 3166-2:GB** country code |
@@ -30,7 +30,7 @@ This should correspond with the date in the filename: see [above](#File-name). T
 **Note**: A file with `origin_date` and `target_end_date` for each submission round is provided [here](https://github.com/european-modelling-hubs/RespiCast-Covid19/blob/main/supporting-files/forecasting_weeks.csv)
 
 #### target
-Values in the `target` column must be a character (string) equal to **"hospital_admissions"**
+Values in the `target` column must be a character (string) equal to **"hospital admissions"**
 
 #### target\_end\_date
 Values in the `target_end_date` column must be a date in the format `YYYY-MM-DD`.
@@ -83,9 +83,9 @@ Values in this column should be non-negative decimal value.
 The following shows a few lines from an example CSV file complying with the required format:
 
     origin_date,target,target_end_date,horizon,location,output_type,output_type_id,value
-    2023-12-05,hospital_admissions,2023-12-03,1,IT,quantile,0.975,6255
-    2023-12-05,hospital_admissions,2023-12-10,2,IT,quantile,0.975,9356
-    2023-12-05,hospital_admissions,2023-12-17,3,IT,quantile,0.975,12022
-    2023-12-05,hospital_admissions,2023-12-24,4,IT,quantile,0.975,15097
-    2023-12-05,hospital_admissions,2023-12-03,1,IT,quantile,0.250,18324
-    2023-12-05,hospital_admissions,2023-12-03,1,IT,median,,23866
+    2023-12-05,hospital admissions,2023-12-03,1,IT,quantile,0.975,6255
+    2023-12-05,hospital admissions,2023-12-10,2,IT,quantile,0.975,9356
+    2023-12-05,hospital admissions,2023-12-17,3,IT,quantile,0.975,12022
+    2023-12-05,hospital admissions,2023-12-24,4,IT,quantile,0.975,15097
+    2023-12-05,hospital admissions,2023-12-03,1,IT,quantile,0.250,18324
+    2023-12-05,hospital admissions,2023-12-03,1,IT,median,,23866
