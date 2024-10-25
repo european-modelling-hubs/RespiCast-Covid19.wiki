@@ -82,9 +82,9 @@ Values in this column should be non-negative decimal value.
 The following shows a few lines from an example CSV file complying with the required format:
 
     origin_date,target,target_end_date,horizon,location,output_type,output_type_id,value
-    2023-12-06,hospital admissions,2023-12-03,1,IT,quantile,0.975,6255
-    2023-12-06,hospital admissions,2023-12-10,2,IT,quantile,0.975,9356
-    2023-12-06,hospital admissions,2023-12-17,3,IT,quantile,0.975,12022
-    2023-12-06,hospital admissions,2023-12-24,4,IT,quantile,0.975,15097
-    2023-12-06,hospital admissions,2023-12-03,1,IT,quantile,0.250,18324
-    2023-12-06,hospital admissions,2023-12-03,1,IT,median,,23866
+    2024-10-23,hospital admissions,2024-10-06,-1,GR,quantile,0.01,599.0
+    2024-10-23,hospital admissions,2024-10-13,0,GR,quantile,0.01,641.0
+    2024-10-23,hospital admissions,2024-10-20,1,GR,quantile,0.01,538.0
+    2024-10-23,hospital admissions,2024-10-27,2,GR,quantile,0.01,466.0
+    2024-10-23,hospital admissions,2024-11-03,3,GR,quantile,0.01,394.0
+    2024-10-23,hospital admissions,2024-11-10,4,GR,quantile,0.01,325.0
